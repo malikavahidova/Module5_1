@@ -16,3 +16,4 @@ cypress/videos/
 cypress.env.json
 state.json
 .env
+mochawesome-report/

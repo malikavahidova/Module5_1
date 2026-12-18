@@ -1,5 +1,4 @@
 export default class BasePage {
-
     visit(path = '/') {
         return cy.visit(path);
     }

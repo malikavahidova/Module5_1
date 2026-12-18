@@ -1,7 +1,6 @@
 import BasePage from '../../core/BasePage.js';
 
 class HomePage extends BasePage {
-
     open() {
         return this.visit('/');
     }
