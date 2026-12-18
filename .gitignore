@@ -1,5 +1,18 @@
+# Dependencies
 node_modules/
+
+# Generated reports
+reports/
+playwright-report/
+test-results/
+allure-results/
+allure-report/
+
+# Cypress artifacts
 cypress/screenshots/
 cypress/videos/
-cypress/downloads/
+
+# Credentials
 cypress.env.json
+state.json
+.env
