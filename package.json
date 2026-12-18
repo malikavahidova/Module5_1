@@ -6,7 +6,7 @@
   "scripts": {
     "test": "cypress run --config-file tests/cypress.config.js --browser chrome",
     "test:open": "cypress open --config-file tests/cypress.config.js"
-},
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/malikavahidova/Module5_1.git"
@@ -20,6 +20,8 @@
   },
   "homepage": "https://github.com/malikavahidova/Module5_1#readme",
   "devDependencies": {
-    "cypress": "^16.5.0"
+    "cypress": "^16.5.0",
+    "cypress-multi-reporters": "^2.1.0",
+    "mochawesome": "^8.1.1"
   }
 }
