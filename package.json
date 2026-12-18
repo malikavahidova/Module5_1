@@ -4,8 +4,9 @@
   "description": "",
   "main": "cypress.config.cy.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+    "test": "cypress run --config-file tests/cypress.config.js --browser chrome",
+    "test:open": "cypress open --config-file tests/cypress.config.js"
+},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/malikavahidova/Module5_1.git"
