@@ -1,7 +1,6 @@
 import BasePage from '../../core/BasePage.js';
 
 class ProductPage extends BasePage {
-
     addToFavorites() {
         return this.click('[data-test="add-to-favorites"]');
     }

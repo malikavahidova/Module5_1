@@ -1,7 +1,6 @@
 import BasePage from '../../core/BasePage.js';
 
 class CheckoutPage extends BasePage {
-
     getCartProduct(productName) {
         return cy.contains(productName);
     }
@@ -19,8 +18,7 @@ class CheckoutPage extends BasePage {
     }
 
     selectPaymentMethod(method) {
-        return this.getElement('[data-test="payment-method"]')
-            .select(method);
+        return this.getElement('[data-test="payment-method"]').select(method);
     }
 
     finishOrder() {

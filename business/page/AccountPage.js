@@ -1,7 +1,6 @@
 import BasePage from '../../core/BasePage.js';
 
 class AccountPage extends BasePage {
-
     getHeading() {
         return this.getElement('h1');
     }
